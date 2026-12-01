@@ -1,0 +1,33 @@
+stubs: licence terms
+
+Copyright (c) 2026 Stubs Labs Ltd, trading as Stubs (company number 17605862, England and Wales). All rights
+reserved.
+
+1. Licence. Stubs Labs Ltd ("we") grants you a free, non-exclusive, non-transferable, worldwide licence to install and
+   run the stubs command-line tool ("the software"), in the form we publish it, for any purpose, including commercial
+   use, on as many machines as you like, and to use it in automated builds and in container images you run.
+
+2. Copies. You may copy the software unmodified, with these terms and the third-party notices it comes with, for
+   example into a container image or an internal package mirror. You may not sell the software itself.
+
+3. Restrictions. You may not modify, decompile, disassemble or reverse engineer the software, except as far as the law
+   allows it despite this restriction. You may not remove or change these terms or any notice in it.
+
+4. Third-party software. The software includes third-party software, listed with its own licences in
+   THIRD_PARTY_NOTICES.md. Those licences, not these terms, apply to that software.
+
+5. The service. The software works with the Stubs registry. Using the registry is covered by its own terms
+   (https://stubs.dev/legal/terms); these terms cover only the software.
+
+6. No warranty. The software is provided "as is", without warranty of any kind, express or implied, including fitness
+   for a particular purpose and non-infringement.
+
+7. Liability. As far as the law allows, we are not liable for any loss or damage arising from the software or its use.
+   Nothing in these terms limits liability that cannot be limited by law.
+
+8. Ending. This licence ends automatically if you break these terms; you must then stop using the software and delete
+   your copies.
+
+9. Law. These terms are governed by the law of England and Wales, and its courts have jurisdiction over any dispute
+   about them. If you use the software as a consumer, you keep the protection of the mandatory laws of the country
+   where you live, and you may also bring a claim in its courts.
